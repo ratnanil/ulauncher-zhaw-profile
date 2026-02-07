@@ -1,0 +1,24 @@
+{
+  "required_api_version": "2",
+  "name": "ZHAW Profile",
+  "description": "Open ZHAW staff profile page",
+  "developer_name": "rata",
+  "icon": "images/icon.png",
+  "preferences": [
+    {
+      "id": "zhaw_kw",
+      "type": "keyword",
+      "name": "ZHAW Profile",
+      "description": "Open ZHAW profile page",
+      "default_value": "zhaw"
+    },
+    {
+      "id": "lang",
+      "type": "select",
+      "name": "Language",
+      "description": "Language for the ZHAW profile page",
+      "default_value": "DE",
+      "options": ["DE", "EN"]
+    }
+  ]
+}
